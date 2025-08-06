@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+        <variable
+            name="viewModel"
+            type="com.example.testing.SharedViewModel" />
+    </data>
+
+
+    <LinearLayout
+    android:id="@+id/displayContainer"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+        <!--        android:text='@{"Username: " + viewModel.username + "\nEmail: " + viewModel.email}'-->
+
+        <TextView
+        android:id="@+id/outputText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text='@{"Welcome, "+viewModel.username}'
+        android:layout_marginTop="50dp"
+        android:layout_marginBottom="50dp"
+        android:layout_gravity="center"
+        tools:ignore="HardcodedText" />
+
+    <Button
+        android:id="@+id/dummyButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:text="For InPage toast"
+        android:layout_marginBottom="20dp"
+        tools:ignore="HardcodedText" />
+
+    <Button
+        android:id="@+id/navigateFromFragmentToFragment"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:text="@string/navigatetonextpage"
+        />
+
+</LinearLayout>
+</layout>
